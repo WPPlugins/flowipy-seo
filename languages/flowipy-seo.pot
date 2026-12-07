@@ -1,0 +1,114 @@
+# Copyright (C) 2026 Flowipy
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Flowipy SEO 1.0.0\n"
+"Report-Msgid-Bugs-To: https://flowipy.com\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: flowipy-seo\n"
+
+#: includes/class-flowipy-admin.php:43 includes/class-flowipy-admin.php:44
+msgid "Flowipy SEO"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:84
+msgid "Your site is connected to Flowipy."
+msgstr ""
+
+#: includes/class-flowipy-admin.php:87
+msgid "Waiting for approval in Flowipy. Finish the approval, then check again."
+msgstr ""
+
+#: includes/class-flowipy-admin.php:98
+msgid "Disconnected from Flowipy."
+msgstr ""
+
+#: includes/class-flowipy-admin.php:109
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-flowipy-admin.php:159
+msgid "Flowipy – AI SEO Content & Publishing"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:170
+msgid "Approve the connection in Flowipy, then come back and press “Check connection”."
+msgstr ""
+
+#: includes/class-flowipy-admin.php:174
+msgid "Open Flowipy to approve"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:181
+msgid "Connection"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:185
+msgid "Status:"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:186
+msgid "Connected"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:193
+msgid "Last article received:"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:199
+msgid "Open Flowipy SEO"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:201
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:205
+msgid "Connect this site to your Flowipy account. Flowipy plans your keywords, writes the articles and sends them here as drafts, scheduled or published posts. No WordPress password is stored."
+msgstr ""
+
+#: includes/class-flowipy-admin.php:208
+msgid "Connect to Flowipy"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:210
+msgid "Check connection"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:215
+msgid "Flowipy is an external service with its own account and pricing. A Flowipy account is required:"
+msgstr ""
+
+#: includes/class-flowipy-admin.php:224
+msgid "Recent activity"
+msgstr ""
+
+#: includes/class-flowipy-connection.php:103
+msgid "Flowipy could not start the connection."
+msgstr ""
+
+#: includes/class-flowipy-connection.php:129
+msgid "No connection has been started yet."
+msgstr ""
+
+#: includes/class-flowipy-connection.php:146
+msgid "Flowipy could not confirm the connection."
+msgstr ""
+
+#: includes/class-flowipy-rest.php:139
+msgid "Invalid payload."
+msgstr ""
+
+#: includes/class-flowipy-rest.php:144
+msgid "A title is required."
+msgstr ""
+
+#: includes/class-flowipy-rest.php:207
+msgid "Received “%1$s” from Flowipy (%2$s)."
+msgstr ""
+
+#: includes/class-flowipy-admin.php:166
+msgid "AI SEO Content & Publishing"
+msgstr ""

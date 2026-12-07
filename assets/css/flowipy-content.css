@@ -1,0 +1,385 @@
+/**
+ * Flowipy SEO article styles.
+ *
+ * Every rule is scoped under .flowipy-article so the plugin never changes the
+ * theme's header, footer, navigation, page width or other posts and pages.
+ * Typography is inherited from the active theme wherever that looks right.
+ */
+
+.flowipy-article {
+	line-height: 1.7;
+}
+
+.flowipy-article > *:first-child {
+	margin-top: 0;
+}
+
+.flowipy-article p {
+	margin: 0 0 1.15em;
+}
+
+.flowipy-article h2 {
+	margin: 2em 0 0.6em;
+	line-height: 1.25;
+}
+
+.flowipy-article h3 {
+	margin: 1.6em 0 0.5em;
+	line-height: 1.3;
+}
+
+.flowipy-article ul,
+.flowipy-article ol {
+	margin: 0 0 1.15em;
+	padding-left: 1.4em;
+}
+
+.flowipy-article li {
+	margin: 0.35em 0;
+}
+
+.flowipy-article img {
+	max-width: 100%;
+	height: auto;
+}
+
+.flowipy-article figure {
+	margin: 1.5em 0;
+}
+
+.flowipy-article figcaption {
+	font-size: 0.9em;
+	opacity: 0.75;
+	margin-top: 0.5em;
+}
+
+/* Key takeaways */
+.flowipy-article .flowipy-key-takeaways {
+	margin: 1.5em 0 2em;
+	padding: 1.1em 1.35em;
+	border: 1px solid rgba(127, 127, 127, 0.22);
+	border-left: 4px solid currentColor;
+	border-radius: 10px;
+	background: rgba(127, 127, 127, 0.06);
+}
+
+.flowipy-article .flowipy-key-takeaways-title {
+	margin: 0 0 0.5em;
+	font-size: 0.8em;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.75;
+}
+
+.flowipy-article .flowipy-key-takeaways ul {
+	margin: 0;
+}
+
+/* Table of contents */
+.flowipy-article .flowipy-toc {
+	margin: 1.5em 0 2em;
+	padding: 1.1em 1.35em;
+	border: 1px solid rgba(127, 127, 127, 0.22);
+	border-radius: 10px;
+}
+
+.flowipy-article .flowipy-toc-title {
+	margin: 0 0 0.4em;
+	font-size: 0.8em;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.75;
+}
+
+.flowipy-article .flowipy-toc ol {
+	margin: 0;
+}
+
+/* Quotes and callouts */
+.flowipy-article blockquote.flowipy-quote,
+.flowipy-article blockquote.flowipy-callout,
+.flowipy-article .flowipy-highlight {
+	margin: 1.5em 0;
+	padding: 0.9em 1.25em;
+	border-left: 4px solid currentColor;
+	border-radius: 0 10px 10px 0;
+	background: rgba(127, 127, 127, 0.06);
+}
+
+.flowipy-article blockquote.flowipy-quote p:last-child,
+.flowipy-article blockquote.flowipy-callout p:last-child,
+.flowipy-article .flowipy-highlight p:last-child {
+	margin-bottom: 0;
+}
+
+/* FAQ */
+.flowipy-article .flowipy-faq-item {
+	margin: 0 0 1.25em;
+}
+
+.flowipy-article .flowipy-faq-question {
+	margin: 0 0 0.35em;
+	font-size: 1.05em;
+}
+
+/* Tables */
+.flowipy-article table {
+	width: 100%;
+	margin: 1.5em 0;
+	border-collapse: collapse;
+	display: block;
+	overflow-x: auto;
+}
+
+.flowipy-article th,
+.flowipy-article td {
+	padding: 0.6em 0.8em;
+	border: 1px solid rgba(127, 127, 127, 0.28);
+	text-align: left;
+	vertical-align: top;
+}
+
+.flowipy-article thead th {
+	background: rgba(127, 127, 127, 0.08);
+}
+
+@media (min-width: 600px) {
+	.flowipy-article table {
+		display: table;
+	}
+}
+
+/* ---------- Design blocks ---------- */
+
+/* Callouts */
+.flowipy-article .flowipy-callout {
+	margin: 1.9em 0;
+	padding: 1.05em 1.35em;
+	border: 1px solid rgba(127, 127, 127, 0.22);
+	border-left: 4px solid #2563eb;
+	border-radius: 0 12px 12px 0;
+	background: rgba(37, 99, 235, 0.05);
+}
+
+.flowipy-article .flowipy-callout--tip {
+	border-left-color: #059669;
+	background: rgba(5, 150, 105, 0.06);
+}
+
+.flowipy-article .flowipy-callout--warning {
+	border-left-color: #d97706;
+	background: rgba(217, 119, 6, 0.07);
+}
+
+.flowipy-article .flowipy-callout--success {
+	border-left-color: #16a34a;
+	background: rgba(22, 163, 74, 0.06);
+}
+
+.flowipy-article .flowipy-callout-title {
+	margin: 0 0 0.4em;
+	font-size: 0.78em;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.8;
+}
+
+.flowipy-article .flowipy-callout p:last-child {
+	margin-bottom: 0;
+}
+
+/* Stat row */
+.flowipy-article .flowipy-stats {
+	margin: 1.9em 0;
+}
+
+.flowipy-article .flowipy-stats-title,
+.flowipy-article .flowipy-steps-title,
+.flowipy-article .flowipy-checklist-title {
+	margin: 0 0 0.5em;
+	font-size: 0.78em;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.8;
+}
+
+.flowipy-article .flowipy-stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	gap: 0.75em;
+}
+
+.flowipy-article .flowipy-stat {
+	padding: 0.9em 1em;
+	border: 1px solid rgba(127, 127, 127, 0.22);
+	border-radius: 12px;
+	text-align: center;
+}
+
+.flowipy-article .flowipy-stat-value {
+	display: block;
+	font-size: 1.6em;
+	font-weight: 800;
+	line-height: 1.1;
+}
+
+.flowipy-article .flowipy-stat-label {
+	display: block;
+	margin-top: 0.25em;
+	font-size: 0.85em;
+	opacity: 0.75;
+}
+
+/* Pull quote */
+.flowipy-article blockquote.flowipy-pullquote {
+	margin: 2.2em 0;
+	padding: 1.2em 0;
+	border: 0;
+	border-top: 2px solid rgba(127, 127, 127, 0.28);
+	border-bottom: 2px solid rgba(127, 127, 127, 0.28);
+	background: none;
+	font-size: 1.25em;
+	line-height: 1.5;
+	font-weight: 600;
+	text-align: center;
+}
+
+.flowipy-article blockquote.flowipy-pullquote p:last-child {
+	margin-bottom: 0;
+}
+
+.flowipy-article blockquote.flowipy-pullquote cite {
+	display: block;
+	margin-top: 0.5em;
+	font-size: 0.72em;
+	font-style: normal;
+	font-weight: 500;
+	opacity: 0.7;
+}
+
+/* Comparison table */
+.flowipy-article .flowipy-table-wrap {
+	margin: 1.9em 0;
+	overflow-x: auto;
+}
+
+.flowipy-article table.flowipy-table {
+	margin: 0;
+}
+
+.flowipy-article table.flowipy-table caption {
+	caption-side: top;
+	text-align: left;
+	padding-bottom: 0.5em;
+	font-size: 0.85em;
+	opacity: 0.75;
+}
+
+/* Steps */
+.flowipy-article .flowipy-steps {
+	margin: 1.9em 0;
+}
+
+.flowipy-article .flowipy-steps ol {
+	counter-reset: flowipy-step;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.flowipy-article .flowipy-steps li {
+	counter-increment: flowipy-step;
+	position: relative;
+	margin: 0 0 0 0.9em;
+	padding: 0.1em 0 0.9em 2.4em;
+	border-left: 2px solid rgba(127, 127, 127, 0.25);
+}
+
+.flowipy-article .flowipy-steps li:last-child {
+	border-left-color: transparent;
+	padding-bottom: 0;
+}
+
+.flowipy-article .flowipy-steps li::before {
+	content: counter(flowipy-step);
+	position: absolute;
+	left: -0.95em;
+	top: 0;
+	width: 1.85em;
+	height: 1.85em;
+	border-radius: 999px;
+	background: #2563eb;
+	color: #fff;
+	font-size: 0.85em;
+	font-weight: 700;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.flowipy-article .flowipy-step-title {
+	display: block;
+	font-weight: 700;
+}
+
+.flowipy-article .flowipy-step-body {
+	display: block;
+	margin-top: 0.15em;
+}
+
+/* Checklist */
+.flowipy-article .flowipy-checklist {
+	margin: 1.9em 0;
+	padding: 1.05em 1.35em;
+	border: 1px solid rgba(127, 127, 127, 0.22);
+	border-radius: 12px;
+}
+
+.flowipy-article .flowipy-checklist ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.flowipy-article .flowipy-checklist li {
+	position: relative;
+	margin: 0.35em 0;
+	padding-left: 1.6em;
+}
+
+.flowipy-article .flowipy-checklist li::before {
+	content: "\2713";
+	position: absolute;
+	left: 0;
+	top: 0;
+	color: #16a34a;
+	font-weight: 800;
+}
+
+/* Inline images */
+.flowipy-article figure.flowipy-inline-image {
+	margin: 2.1em 0;
+}
+
+.flowipy-article figure.flowipy-inline-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 14px;
+}
+
+.flowipy-article figure.flowipy-inline-image .flowipy-credit {
+	opacity: 0.7;
+}
+
+/* Divider */
+.flowipy-article hr.flowipy-divider {
+	margin: 2.6em 0;
+	border: 0;
+	height: 1px;
+	background: linear-gradient(90deg, transparent, rgba(127, 127, 127, 0.45), transparent);
+}
